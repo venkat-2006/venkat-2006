@@ -2,32 +2,28 @@
 
 ### 🚀 Projects
 
-- ⚙️ **[Orqestra](https://github.com/venkat-2006/Orqestra)** — Workflow orchestration · [Live demo](https://orqestra-engine.vercel.app/playground/)
-- 📄 **[Fileonix](https://github.com/venkat-2006/Fileonix)** — Async document processing
-- 💸 **[SplitHQ](https://github.com/venkat-2006/SplitHQ)** — Group expense splitting
-- 🔐 **[AuthNora](https://github.com/venkat-2006/AuthNora)** — Passwordless authentication
-- 🛰️ **[LULC_ML](https://github.com/venkat-2006/LULC_ML)** — Satellite image classification
+<p align="center">
+  <a href="https://github.com/venkat-2006/Orqestra"><img src="assets/project-orqestra.svg" width="100%" alt="Orqestra — Durable workflow orchestration" /></a>
+</p>
+
+[Try the Orqestra playground](https://orqestra-engine.vercel.app/playground/)
+
+<p align="center">
+  <a href="https://github.com/venkat-2006/Fileonix"><img src="assets/project-fileonix.svg" width="49%" alt="Fileonix — Asynchronous document processing" /></a>
+  <a href="https://github.com/venkat-2006/SplitHQ"><img src="assets/project-splithq.svg" width="49%" alt="SplitHQ — Group expense splitting" /></a>
+  <a href="https://github.com/venkat-2006/AuthNora"><img src="assets/project-authnora.svg" width="49%" alt="AuthNora — Passwordless authentication" /></a>
+  <a href="https://github.com/venkat-2006/LULC_ML"><img src="assets/project-lulc.svg" width="49%" alt="LULC_ML — Satellite image classification" /></a>
+</p>
 
 ### 🛠️ Tech stack
 
-**Languages**  
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-**Frontend**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-**Backend & databases**  
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Fastify](https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Infrastructure**  
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Languages: JavaScript, TypeScript, Java, Python, C++, C. Frontend: React, Next.js, Tailwind CSS. Backend: Node.js, Express, Fastify, PostgreSQL, Redis, MongoDB. Infrastructure: Docker, Git, Linux.](assets/tech-stack.svg)
 
 ### 🏙️ Contribution city
 
 [![Animated 3D contribution skyline — open the GitHub activity calendar](assets/contribution-city.svg)](https://github.com/venkat-2006#js-contribution-activity-description)
 
-### 🧩 Problem solving
+### Competitive Programming
 
 - **Codeforces:** Specialist (1428)
 - **LeetCode:** Knight (2002)
-
