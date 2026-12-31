@@ -29,4 +29,4 @@
 ### 🧩 Problem solving
 
 **Codeforces** · Specialist · **1428** rating · 1433 peak  
-**LeetCode** · Competitive programming
+**LeetCode** · Knight · **2002** rating · Top **2.66%**
