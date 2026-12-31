@@ -29,12 +29,12 @@ function render(weeks) {
 <text x="28" y="52" font-size="10.5" fill="#8faab9" letter-spacing=".8">ONE YEAR · ONE BLOCK PER DAY</text>
 <text x="833" y="34" font-size="20" font-weight="700" text-anchor="end" fill="#a4fbd0">${sum.toLocaleString("en-US")}</text>
 <text x="833" y="51" font-size="10.5" text-anchor="end" fill="#8faab9">${active} active days · peak ${max}</text>
-<path d="${path} Z" fill="#0d202d" stroke="#20394a" stroke-width="1"/>
+<g transform="translate(0 -20)"><path d="${path} Z" fill="#0d202d" stroke="#20394a" stroke-width="1"/>
 ${tiles.join("")}
 <path d="${frontPath}" fill="none" stroke="#284f51" stroke-width="1.2"/>
 <g class="motion"><path d="${frontPath}" fill="none" stroke="#58efb0" stroke-width="3" stroke-linecap="round" pathLength="100" stroke-dasharray="9 91" stroke-dashoffset="0" opacity=".8"><animate attributeName="stroke-dashoffset" values="9;-100" dur="10s" repeatCount="indefinite"/></path><g><circle r="7" fill="#60ffc0" opacity=".7" filter="url(#glow)"/><circle r="3" fill="#d4ffed"/><animateMotion path="${frontPath}" dur="10s" repeatCount="indefinite"/></g></g>
 ${months.join("")}
-<text x="28" y="281" fill="#8faab9" font-size="10">ACTIVITY</text>
+</g><text x="28" y="281" fill="#8faab9" font-size="10">ACTIVITY</text>
 ${pal.map((c,i)=>`<rect x="${91+i*14}" y="271" width="10" height="10" rx="2" fill="${c[0]}"/>`).join("")}<text x="168" y="281" fill="#8faab9" font-size="10">HIGH</text>
 <text x="833" y="281" text-anchor="end" fill="#8faab9" font-size="10">HEIGHT = CONTRIBUTION COUNT</text></svg>`;
 }
