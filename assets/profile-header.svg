@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="118" viewBox="0 0 860 118" role="img" aria-labelledby="title desc">
-<title id="title">Hello, world.</title><desc id="desc">Backend systems and developer tools. Animated network signals.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2b"/><stop offset="1" stop-color="#07121c"/></linearGradient><linearGradient id="signal" x2="1" y2="0"><stop stop-color="#376c76"/><stop offset="1" stop-color="#81e8b3"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs>
-<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace} @media(prefers-reduced-motion:reduce){.animated{display:none}}</style>
-<rect x="1" y="1" width="858" height="116" rx="17" fill="url(#bg)" stroke="#293e4f"/>
-<g fill="none" stroke="#213c48" stroke-width="1"><path d="M585 24 H620 L644 48 H708 L728 28 H825"/><path d="M565 61 H616 L642 87 H740 L763 64 H825"/><path d="M648 48 V87 M708 48 V87 M740 87 L764 100 H825" /><path d="M590 88 H615 L644 59 H726 L747 80 H825"/></g>
-<g fill="#142d39" stroke="#4a7981" stroke-width="1.5"><rect x="636" y="39" width="17" height="17" rx="3"/><rect x="699" y="39" width="17" height="17" rx="3"/><rect x="732" y="79" width="17" height="17" rx="3"/><circle cx="825" cy="28" r="3.5"/><circle cx="825" cy="64" r="3.5"/><circle cx="825" cy="100" r="3.5"/></g>
-<g class="animated"><circle r="7" fill="#64ffc2" filter="url(#glow)" opacity=".5"><animateMotion path="M585 24 H620 L644 48 H708 L728 28 H825" dur="4.7s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#c8fff0"><animateMotion path="M585 24 H620 L644 48 H708 L728 28 H825" dur="4.7s" repeatCount="indefinite"/></circle><circle r="3" fill="#7ce0b3"><animateMotion path="M565 61 H616 L642 87 H740 L763 64 H825" dur="5.6s" repeatCount="indefinite"/></circle></g>
-<text x="28" y="35" font-size="13" fill="#80e9b5" font-weight="600">&gt; whoami</text>
-<text x="28" y="73" font-size="35" font-weight="700" fill="#e7faff">hello, world.</text><rect class="animated" x="307" y="45" width="9" height="28" rx="1" fill="#70f0b9"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/></rect>
-<text x="28" y="96" font-size="13" fill="#a1becb">Backend systems · Developer tools</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="130" viewBox="0 0 860 130" role="img" aria-labelledby="title desc">
+<title id="title">VENKAT</title><desc id="desc">Backend systems and developer tools, with animated isometric computing nodes.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2b"/><stop offset="1" stop-color="#07121c"/></linearGradient><linearGradient id="top" x2="1" y2="1"><stop stop-color="#85edcb"/><stop offset="1" stop-color="#2c9594"/></linearGradient><filter id="glow" x="-120%" y="-120%" width="340%" height="340%"><feGaussianBlur stdDeviation="3.2"/></filter></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace} @media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+<rect x="1" y="1" width="858" height="128" rx="17" fill="url(#bg)" stroke="#293e4f"/>
+<g fill="none" stroke="#24404d" stroke-width="1"><path d="M492 80 640 19 831 91 685 118Z"/><path d="M526 94 675 32M560 107 709 45M597 118 742 58M533 63 722 111M566 49 756 104M601 34 791 97"/></g>
+<path d="M525 87 605 54 676 84 742 57 811 83" fill="none" stroke="#4f887f" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(600 29)"><path d="M0 24 33 8 66 24 66 55 33 71 0 55Z" fill="#0f3039" stroke="#3f7c79"/><path d="M0 24 33 40 33 71 0 55Z" fill="#176368"/><path d="M33 40 66 24 66 55 33 71Z" fill="#11424b"/><path d="M0 24 33 8 66 24 33 40Z" fill="url(#top)"/><path d="M15 24 33 15 51 24 33 33Z" fill="none" stroke="#c8fff0" opacity=".65"/><path d="M8 44 24 52M8 50 24 58" stroke="#83e9c0" opacity=".5"/></g>
+<g transform="translate(702 8)"><path d="M0 24 33 8 66 24 66 62 33 78 0 62Z" fill="#0f3039" stroke="#3f7c79"/><path d="M0 24 33 40 33 78 0 62Z" fill="#1e7176"/><path d="M33 40 66 24 66 62 33 78Z" fill="#143c49"/><path d="M0 24 33 8 66 24 33 40Z" fill="#91ebc7"/><path d="M9 24 33 13 57 24 33 35Z" fill="#2faaa0"/><path d="M8 45 24 53M8 51 24 59M8 57 24 65" stroke="#a6f8e0" opacity=".68"/></g>
+<g transform="translate(755 65)"><path d="M0 14 21 4 42 14 42 32 21 42 0 32Z" fill="#10323d" stroke="#4c8c86"/><path d="M0 14 21 24 21 42 0 32Z" fill="#22666a"/><path d="M21 24 42 14 42 32 21 42Z" fill="#153e49"/><path d="M0 14 21 4 42 14 21 24Z" fill="#56c5ad"/></g>
+<g class="motion"><circle r="7" fill="#65ffc9" opacity=".7" filter="url(#glow)"><animateMotion path="M525 87 605 54 676 84 742 57 811 83" dur="5.5s" repeatCount="indefinite"/></circle><circle r="3" fill="#d7fff2"><animateMotion path="M525 87 605 54 676 84 742 57 811 83" dur="5.5s" repeatCount="indefinite"/></circle></g>
+<text x="28" y="63" font-size="40" font-weight="700" letter-spacing="1.8" fill="#e7faff">VENKAT</text>
+<text x="28" y="90" font-size="15" fill="#a1becb">Backend systems · Developer tools</text></svg>
