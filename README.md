@@ -2,11 +2,13 @@
 
 ### 🚀 Projects
 
-- ⚙️ **[Orqestra](https://github.com/venkat-2006/Orqestra)** — Workflow orchestration · [Live demo](https://orqestra-engine.vercel.app/playground/)
-- 📄 **[Fileonix](https://github.com/venkat-2006/Fileonix)** — Async document processing
-- 💸 **[SplitHQ](https://github.com/venkat-2006/SplitHQ)** — Group expense splitting
-- 🔐 **[AuthNora](https://github.com/venkat-2006/AuthNora)** — Passwordless authentication
-- 🛰️ **[LULC_ML](https://github.com/venkat-2006/LULC_ML)** — Satellite image classification
+| Project | Description | Links |
+| :--- | :--- | :--- |
+| ⚙️ **Orqestra** | Workflow orchestration | [Repo](https://github.com/venkat-2006/Orqestra) · [Live demo](https://orqestra-engine.vercel.app/playground/) |
+| 📄 **Fileonix** | Async document processing | [Repo](https://github.com/venkat-2006/Fileonix) |
+| 💸 **SplitHQ** | Group expense splitting | [Repo](https://github.com/venkat-2006/SplitHQ) |
+| 🔐 **AuthNora** | Passwordless authentication | [Repo](https://github.com/venkat-2006/AuthNora) |
+| 🛰️ **LULC_ML** | Satellite image classification | [Repo](https://github.com/venkat-2006/LULC_ML) |
 
 ![Animated 3D data flow](assets/data-flow.svg)
 
