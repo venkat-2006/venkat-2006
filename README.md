@@ -8,6 +8,8 @@
 - 🔐 **[AuthNora](https://github.com/venkat-2006/AuthNora)** — Passwordless authentication
 - 🛰️ **[LULC_ML](https://github.com/venkat-2006/LULC_ML)** — Satellite image classification
 
+![Animated 3D data flow](assets/data-flow.svg)
+
 ### 🛠️ Tech stack
 
 **Languages**  
@@ -21,6 +23,8 @@
 
 **Infrastructure**  
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+
+![Animated 3D orbital modules](assets/orbit-flow.svg)
 
 ### 🏙️ Contribution city
 
