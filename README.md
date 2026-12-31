@@ -1,6 +1,6 @@
 # Hey there! 👋
 
-![Typing animation: Backend systems, Developer tools, Learning Go](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1100&color=36BCF7&width=435&height=35&lines=Backend+systems;Developer+tools;Learning+Go)
+![Typing animation: Backend systems, Developer tools, Learning Go](https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1100&color=36BCF7&width=435&height=35&lines=Backend+systems;Developer+tools;)
 
 ### 🚀 Projects
 
