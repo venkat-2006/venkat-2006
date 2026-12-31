@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="118" viewBox="0 0 860 118" role="img" aria-labelledby="title desc">
+<title id="title">Hello, world.</title><desc id="desc">Backend systems and developer tools. Animated network signals.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111d2b"/><stop offset="1" stop-color="#07121c"/></linearGradient><linearGradient id="signal" x2="1" y2="0"><stop stop-color="#376c76"/><stop offset="1" stop-color="#81e8b3"/></linearGradient><filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter></defs>
+<style>text{font-family:ui-monospace,SFMono-Regular,Consolas,monospace} @media(prefers-reduced-motion:reduce){.animated{display:none}}</style>
+<rect x="1" y="1" width="858" height="116" rx="17" fill="url(#bg)" stroke="#293e4f"/>
+<g fill="none" stroke="#213c48" stroke-width="1"><path d="M585 24 H620 L644 48 H708 L728 28 H825"/><path d="M565 61 H616 L642 87 H740 L763 64 H825"/><path d="M648 48 V87 M708 48 V87 M740 87 L764 100 H825" /><path d="M590 88 H615 L644 59 H726 L747 80 H825"/></g>
+<g fill="#142d39" stroke="#4a7981" stroke-width="1.5"><rect x="636" y="39" width="17" height="17" rx="3"/><rect x="699" y="39" width="17" height="17" rx="3"/><rect x="732" y="79" width="17" height="17" rx="3"/><circle cx="825" cy="28" r="3.5"/><circle cx="825" cy="64" r="3.5"/><circle cx="825" cy="100" r="3.5"/></g>
+<g class="animated"><circle r="7" fill="#64ffc2" filter="url(#glow)" opacity=".5"><animateMotion path="M585 24 H620 L644 48 H708 L728 28 H825" dur="4.7s" repeatCount="indefinite"/></circle><circle r="3.5" fill="#c8fff0"><animateMotion path="M585 24 H620 L644 48 H708 L728 28 H825" dur="4.7s" repeatCount="indefinite"/></circle><circle r="3" fill="#7ce0b3"><animateMotion path="M565 61 H616 L642 87 H740 L763 64 H825" dur="5.6s" repeatCount="indefinite"/></circle></g>
+<text x="28" y="35" font-size="13" fill="#80e9b5" font-weight="600">&gt; whoami</text>
+<text x="28" y="73" font-size="35" font-weight="700" fill="#e7faff">hello, world.</text><rect class="animated" x="307" y="45" width="9" height="28" rx="1" fill="#70f0b9"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.4s" repeatCount="indefinite"/></rect>
+<text x="28" y="96" font-size="13" fill="#a1becb">Backend systems · Developer tools</text>
+</svg>
